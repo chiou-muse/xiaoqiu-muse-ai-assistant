@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>小邱的 Muse AI 小幫手介紹</title>
+  <style>
+    * { box-sizing: border-box; }
+    body { margin: 0; font-family: "Noto Sans TC", "Microsoft JhengHei", sans-serif; background: #faf7ec; color: #142927; }
+    main { max-width: 1240px; margin: 0 auto; padding: 64px 32px 80px; position: relative; overflow: hidden; }
+    .badge { display: inline-block; background: #1f5952; color: white; padding: 12px 24px; border-radius: 999px; font-weight: 700; letter-spacing: .08em; }
+    h1 { font-size: clamp(44px, 7vw, 84px); line-height: 1.12; margin: 36px 0 24px; max-width: 820px; }
+    .lead { font-size: clamp(20px, 3vw, 30px); color: #40514e; max-width: 720px; line-height: 1.6; }
+    .button { display: inline-block; margin-top: 28px; background: #f27345; color: white; text-decoration: none; padding: 18px 34px; border-radius: 999px; font-size: 20px; font-weight: 700; }
+    .avatar { position: absolute; right: 40px; top: 120px; width: 280px; height: 280px; border-radius: 50%; background: #1f5952; color: white; display: grid; place-items: center; font-size: 64px; font-weight: 800; box-shadow: 120px -120px 0 40px #ffd37a; }
+    .cards { display: grid; grid-template-columns: repeat(4, 1fr); gap: 24px; margin-top: 120px; }
+    .card { border-radius: 28px; padding: 28px; min-height: 190px; }
+    .card:nth-child(1) { background: #d9eee7; } .card:nth-child(2) { background: #ffe6c7; }
+    .card:nth-child(3) { background: #e0e5ff; } .card:nth-child(4) { background: #ffdde2; }
+    .num { color: #1f5952; font-weight: 800; } h2 { font-size: 30px; margin: 18px 0 10px; } p { line-height: 1.6; }
+    footer { margin-top: 48px; color: #5b6b68; }
+    @media (max-width: 900px) { .avatar { display: none; } .cards { grid-template-columns: repeat(2, 1fr); margin-top: 64px; } }
+    @media (max-width: 560px) { .cards { grid-template-columns: 1fr; } main { padding: 40px 20px 56px; } }
+  </style>
+</head>
+<body>
+  <main>
+    <span class="badge">MUSE AI 小幫手</span>
+    <div class="avatar" aria-hidden="true">小邱</div>
+    <h1>小邱的<br>Muse AI 小幫手介紹</h1>
+    <p class="lead">整理資料、設計內容、製作網站，一步一步陪你完成。</p>
+    <a class="button" href="#features">開始認識小邱</a>
+    <section class="cards" id="features" aria-label="小邱的功能">
+      <article class="card"><div class="num">01</div><h2>整理資料</h2><p>把筆記和想法整理清楚。</p></article>
+      <article class="card"><div class="num">02</div><h2>設計內容</h2><p>製作圖片、簡報與版面。</p></article>
+      <article class="card"><div class="num">03</div><h2>製作網站</h2><p>從設計到程式一步完成。</p></article>
+      <article class="card"><div class="num">04</div><h2>規劃任務</h2><p>追蹤進度，不漏掉事情。</p></article>
+    </section>
+    <footer>本網站由小邱使用 Notion、Figma、GitHub 與 Canva 工作流製作。</footer>
+  </main>
+</body>
+</html>
